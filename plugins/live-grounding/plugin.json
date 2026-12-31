@@ -1,0 +1,8 @@
+{
+  "id": "kobrix-live-grounding",
+  "name": "Date & Docs Grounding",
+  "version": "1.0.0",
+  "description": "Prevents stale training-cutoff hallucinations using live device clock and web verification.",
+  "skills": ["SKILL.md"],
+  "mcp": []
+}

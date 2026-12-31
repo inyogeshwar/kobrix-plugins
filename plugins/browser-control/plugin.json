@@ -1,0 +1,8 @@
+{
+  "id": "kobrix-browser-control",
+  "name": "Web Browser Automation",
+  "version": "1.0.0",
+  "description": "Token-saving web search, DOM inspection, and live browser testing workflow.",
+  "skills": ["SKILL.md"],
+  "mcp": []
+}

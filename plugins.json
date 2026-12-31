@@ -26,6 +26,22 @@
       "category": "official",
       "description": "Prevents stale training-cutoff hallucinations using live clock checks and web verification.",
       "manifest": "plugins/live-grounding/plugin.json"
+    },
+    {
+      "id": "kobrix-web-fullstack",
+      "name": "Web & Frontend Studio",
+      "version": "1.0.0",
+      "category": "official",
+      "description": "Responsive HTML/CSS/JS, React, and Next.js engineering rules with live browser checks.",
+      "manifest": "plugins/web-fullstack/plugin.json"
+    },
+    {
+      "id": "kobrix-security-audit",
+      "name": "Security & Hygiene Auditor",
+      "version": "1.0.0",
+      "category": "official",
+      "description": "Authorized defensive security review for secrets, injections, SSRF, and path traversal.",
+      "manifest": "plugins/security-audit/plugin.json"
     }
   ]
 }

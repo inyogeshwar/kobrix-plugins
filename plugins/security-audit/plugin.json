@@ -1,0 +1,8 @@
+{
+  "id": "kobrix-security-audit",
+  "name": "Security & Hygiene Auditor",
+  "version": "1.0.0",
+  "description": "Authorized defensive security review for secrets, injections, SSRF, and path traversal.",
+  "skills": ["SKILL.md"],
+  "mcp": []
+}

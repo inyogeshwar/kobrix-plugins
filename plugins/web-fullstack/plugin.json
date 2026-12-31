@@ -1,0 +1,8 @@
+{
+  "id": "kobrix-web-fullstack",
+  "name": "Web & Frontend Studio",
+  "version": "1.0.0",
+  "description": "Responsive HTML/CSS/JS, React, and Next.js engineering rules with live browser checks.",
+  "skills": ["SKILL.md"],
+  "mcp": []
+}
