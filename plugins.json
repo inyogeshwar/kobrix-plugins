@@ -1,0 +1,31 @@
+{
+  "format": "kobrix-plugin-index",
+  "format_version": 1,
+  "repository": "inyogeshwar/kobrix-plugins",
+  "plugins": [
+    {
+      "id": "kobrix-android-dev",
+      "name": "Android & Compose Builder",
+      "version": "1.0.0",
+      "category": "official",
+      "description": "Kotlin, Jetpack Compose, Gradle build & verification workflow for Android apps.",
+      "manifest": "plugins/android-dev/plugin.json"
+    },
+    {
+      "id": "kobrix-browser-control",
+      "name": "Web Browser Automation",
+      "version": "1.0.0",
+      "category": "official",
+      "description": "Token-saving web search, DOM inspection, and live browser testing skill pack.",
+      "manifest": "plugins/browser-control/plugin.json"
+    },
+    {
+      "id": "kobrix-live-grounding",
+      "name": "Date & Docs Grounding",
+      "version": "1.0.0",
+      "category": "official",
+      "description": "Prevents stale training-cutoff hallucinations using live clock checks and web verification.",
+      "manifest": "plugins/live-grounding/plugin.json"
+    }
+  ]
+}

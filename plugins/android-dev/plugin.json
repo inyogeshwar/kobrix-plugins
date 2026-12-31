@@ -1,0 +1,8 @@
+{
+  "id": "kobrix-android-dev",
+  "name": "Android & Compose Builder",
+  "version": "1.0.0",
+  "description": "Kotlin, Jetpack Compose, Gradle test & APK build discipline.",
+  "skills": ["SKILL.md"],
+  "mcp": []
+}
