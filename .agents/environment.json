@@ -1,0 +1,3 @@
+{
+  "install": "node -e \"const fs=require('fs'), path=require('path'); const idx=JSON.parse(fs.readFileSync('plugins.json','utf8')); for (const p of idx.plugins) { JSON.parse(fs.readFileSync(p.manifest,'utf8')); const s=path.join(path.dirname(p.manifest),'SKILL.md'); if (!fs.existsSync(s)) throw new Error('Missing '+s); } console.log('Validated '+idx.plugins.length+' plugins');\""
+}
